@@ -1,0 +1,67 @@
+/* ===== Podstawowe ustawienia wyglądu ===== */
+body {
+  font-family: Arial, sans-serif;   /* krój czcionki */
+  margin: 24px;                     /* marginesy wokół całej strony */
+  background: #f7fbff;              /* kolor tła strony */
+  color: #222;                      /* kolor tekstu */
+  line-height: 1.6;                 /* odstęp między liniami */
+}
+
+h1 {
+  margin-top: 0; /* usuwa dodatkowy odstęp nad nagłówkiem */
+}
+
+/* ===== Styl zwykłego linku ===== */
+.link {
+  color: #0645ad;         /* kolor tekstu linku */
+  text-decoration: none;  /* usuwa podkreślenie */
+}
+.link:hover {
+  text-decoration: underline; /* podkreślenie pojawia się po najechaniu myszką */
+}
+
+/* ===== Styl PRZYCISKU (tak naprawdę linka) ===== */
+.btn {
+  display: inline-block;         /* sprawia, że link zachowuje się jak przycisk */
+  padding: 10px 16px;            /* odstęp wewnętrzny (góra-dół, lewo-prawo) */
+  border-radius: 8px;            /* zaokrąglone rogi */
+  text-decoration: none;         /* usuwa podkreślenie */
+  border: 1px solid #3b82f6;     /* kolor i grubość obramowania */
+  background: #e8f0ff;           /* kolor tła przycisku */
+  color: #0b3aa5;                /* kolor tekstu na przycisku */
+  font-weight: bold;             /* pogrubiony tekst */
+  transition: transform 0.05s ease, background 0.2s ease; /* animacja */
+}
+.btn:hover {
+  background: #dbe8ff;           /* kolor tła po najechaniu myszką */
+}
+.btn:active {
+  transform: scale(0.98);        /* przycisk lekko się „wciska” przy kliknięciu */
+}
+
+/* ===== Drugi wariant przycisku (np. powrót) ===== */
+.btn.secondary {
+  border-color: #64748b;         /* inny kolor obramowania */
+  color: #1f2937;                /* ciemniejszy kolor tekstu */
+  background: #eef2f7;           /* jaśniejsze tło */
+}
+.btn.secondary:hover {
+  background: #e6ebf2;           /* zmiana tła po najechaniu */
+}
+
+
+/* ZMIANY (opcjonalne): przykładowo zmieniono kolory przycisku .btn */
+.btn {
+  border: 1px solid #16a34a;     /* ZMIANA: zielona ramka */
+  background: #e8fbe8;           /* ZMIANA: jasnozielone tło */
+  color: #065f46;                /* ZMIANA: ciemnozielony tekst */
+}
+.btn:hover { background: #d8f7d8; } /* ZMIANA: tło po najechaniu */
+
+/* ZMIANY (opcjonalne): wariant secondary */
+.btn.secondary {
+  border-color: #0ea5e9;         /* niebieska ramka */
+  color: #0c4a6e;                /* ciemny niebieski tekst */
+  background: #e0f2fe;           /* jasnoniebieskie tło */
+}
+.btn.secondary:hover { background: #dbeafe; }
